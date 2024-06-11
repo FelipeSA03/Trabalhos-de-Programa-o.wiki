@@ -1,6 +1,7 @@
 Welcome to the Trabalhos-de-Programa-o wiki!
 Programação:
 
+
 Trabalho 1:
 
 Algoritmo:
@@ -26,6 +27,9 @@ Conjunto de estruturas utilizados pelo sistema operacional de um computador para
 Jurimetria:
 
 Utiliza métodos estatísticos para estudar padrões no sistema jurídico,como decisões judiciais e legislação.Ela busca insights sobre o sistema legal.
+
+
+
 
 
 Trabalho 2:
@@ -57,6 +61,10 @@ Variável:
 Em computação, uma variável é um espaço de armazenamento que pode conter um valor que pode ser alterado durante a execução de um programa. As variáveis têm nomes que as identificam e tipos que especificam que tipo de dados elas podem armazenar, como números, texto, booleanos, entre outros.
 
 
+
+
+
+
 Trabalho 3:
 
 A)A LGPD (Lei Geral de Proteção de Dados) regula o tratamento de dados pessoais no Brasil, incluindo armazenamento em data centers. Data centers devem garantir segurança e privacidade dos dados conforme exigido pela LGPD, implementando medidas técnicas e organizacionais para proteção
@@ -68,6 +76,10 @@ Um exemplo de formato de arquivo de dados aberto seria o formato .csv (valores s
 
 
 b.2)Há implicações sobre os dados públicos em algumas áreas, como exemplo,a área governamental,inovação e desenvolvimento econômico
+
+
+
+
 
 
 Trabalho 4:
@@ -101,6 +113,10 @@ Ex:
 console.log("boa tarde");
 
 
+
+
+
+
 Trabalho 5:
 
 Linguagem Phyton:
@@ -124,6 +140,9 @@ else:
     print("Você é menor de idade.
 
 
+
+
+
 Trabalho 6:
 
 Ordem de procedência de operadores lógicos:
@@ -142,12 +161,16 @@ Como modificar a ordem de operações lógicas:
 Utilizando os parênteses na estrutura de avaliação em uma ordem específica, é possível mudar a ordem de precedência. Por exemplo, nas expressões lógicas, é utilizado os parênteses para detalhar a ordem desejada de avaliação.
 
 
+
+
+
+
 Trabalho 7: 
 
 def desenhar_triangulo(n):
     for i in range(1, n + 1):
         print('*' * i)
 
-# Exemplo de uso
+ Exemplo de uso
 n = 4
 desenhar_triangulo(n)
